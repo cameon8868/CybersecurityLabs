@@ -56,56 +56,133 @@ SQL Инъекционная атака: плейбук, созданный дл
 
 Эти шаги должны произойти в течение нескольких минут после выявления угрозы. Как уже говорилось, это временные исправления, предназначенные только для того, чтобы «остановить кровотечение» и дать команде достаточно времени для анализа воздействия и реализации более постоянного исправления.
 
+
+## Устранение угрозы
+
+С сдерживаемой угрозой наше внимание теперь обращается на искоренение. Другими словами, мы хотим устранить первопричину инцидента, а также любые другие вредоносные артефакты из нашего приложения. Сейчас мы обсудим некоторые ключевые меры по искоренению:
+
+- Исправление уязвимостей: если инцидент был результатом уязвимости, присутствующей в приложении, например, SQL Пример обсуждался ранее, затем это нужно исправить, чтобы полностью искоренить его. Из AppSec IR С точки зрения перспективы, это, вероятно, будет выглядеть как рекомендация для команды разработчиков написать исправление / изменение конфигурации кода («горячий исправление», hotfix), чтобы закрыть дыру в безопасности. Это должно быть сделано быстро, но с большой осторожностью, чтобы это не сломало другие функции в приложении.
+
+- Удалить вредоносные артефакты: если злоумышленник получил авторизованный доступ к приложению, он оставил после себя вредоносные артефакты. Их следует найти и удалить. Это может включать вредоносные программы, веб-оболочки или любой вредоносный код/инъекции с серверов и баз данных. Этого можно достичь, запустив антивирусные инструменты, восстановив чистые версии файлов, и, в крайних случаях, скомпрометированные системы могут потребоваться перестроить с нуля.
+
+- Сохранение судебно-медицинских доказательств: в то время как процесс очистки и искоренения происходит, важно сохранить доказательства нападения. На практике это может выглядеть как член команды, которому поручено делать резервные копии или снимки соответствующих данных (логи, образцы вредоносного кода, история запросов и т. Д.), Поскольку эти доказательства могут потребоваться для более глубокого расследования или юридических целей позже.
+
+- Сброс учетных записей / отзыва учетных записей: в зависимости от того, взял ли злоумышленник п од контроль определенные учетные записи во время эскалации привилегий или даже создал учетные записи, эти учетные записи должны быть очищены. Сброс паролей/API ключи к аккаунтам, которые нужны, удаляют те, которые не нужны.
+
+## Восстановительные и валидационные системы
+
+С устранением угрозы мы теперь хотим безопасно восстановить наше применение и лежащие в основе системы в полном рабочем состоянии. Вот несколько шагов, которые можно предпринять на этом этапе:
+
+- Проверка и тестирование: Прежде чем инцидент может быть безопасно объявлен окончен, вы должны подтвердить, что системы полностью функциональны и безопасны. Убедитесь, что приложения, базы данных и сетевые устройства работают так, как ожидалось, и подтвердите, что уязвимость действительно была исправлена. Тестирование безопасности и обеспечение того, чтобы уязвимости не могли быть воспроизведены, имеют решающее значение на данном этапе.
+
+- Восстановление системы: как только будет подтверждено, что приложение безопасно, системы должны быть возвращены в эксплуатацию. Это может включать в себя восстанавливающие конечные точки, которые были отключены во время фазы сдерживания. Теперь, когда они были исправлены, сначала отдавайте приоритет критически важным услугам для возобновления бизнес-операций.
+
+- Мониторинг для повторения: Как и после искоренения, очень важно внимательно следить за вашей заявкой, когда оно вернется к производству. Вы и ваша команда подтвердили, что уязвимость не воспроизводима, но злоумышленники никогда не должны быть недооценены, поэтому журналы и оповещения должны строго контролироваться.
+
+## Уроки обучения
+
+После того, как операции были восстановлены, основное внимание должно теперь обратить внимание на то, какие уроки, как команда, могут быть извлечены из этого инцидента в будущем, часто называемого вскрытием. Очень важно подходить к этому с безупречным мышлением. Наша цель на данном этапе состоит в том, чтобы понять, что произошло и как улучшить, а не стыдить кого-либо за ошибки. После того, как вскрытие было проведено, следует подготовить подробный отчет об инцидентах, в том числе: график событий, анализ первопричин, оценка ответов, извлеченные уроки и рекомендации. Этот отчет часто может быть золотой жилой с точки зрения преобразования позы вашей команды, принятия всех этих выводов и рекомендаций и подачи их в подготовку, чтобы инцидент, подобный этому, не повторился. 
+
 ## Ответы
 
-Task 1:
+### Task 1
+
+`-`
+
+
+### Task 2
+
+Вопрос?`Ответ`
+
+Which tool type analyses logs and aggregates security events across applications? `SIEM`
+
+Which IR phase focuses on deploying emergency WAF rules to stop an ongoing exploit?`Containment`
+
+### Task 3
+
+Вопрос?`Ответ`
+
+Which approach reduces the likelihood of serious application incidents occurring? `Secure by Design`
+
+Which OWASP Top 10 category highlights the risk of poor observability in applications? `A09: Security Loging and Monitoring Failures`
+
+What type of document outlines step-by-step actions to contain and respond to specific security incidents? `IR playbooks`
+
+
+### Task 4
+
+Вопрос?`Ответ`
+
+What is a common detection method involving incentivising third parties to find vulnerabilities?`Bug Bounty`
+
+What specific mechanism allows a vulnerable feature to be disabled instantly without redeploying the application?`Feature Flag`
+
+What type of tool is commonly used to block specific malicious traffic patterns or IP addresses during an incident?`WAF`
+
+
+
+### Task 5
+
+Вопрос?`Ответ`
+
+Разработчик будет толкать ____, чтобы исправить уязвимость и закрыть дыру в безопасности.
+A developer will push a ______ in order to patch the vulnerability and close the security hole. `hotfix`
+
+Маршруты, отключенные на этапе ________, теперь могут быть повторно включены на этапе восстановления.
+Routes disabled during the ___________ phase can now be re-enabled during the restoration phase. `containment`
+
+Процесс обсуждения того, какие уроки можно извлечь из этого инцидента в будущем, называется как?
+The process of discussing what lessons can be learned from this incident going forward is called what? `post-mortem`
+
+После этого процесса, что должно быть произведено?
+Following this process, what should be produced? `Incident Report`
+
+### Task 6
+
+Открыв виртуальную машину, откроем json файл с отчетом:
+
 ```
--
+ssh appsecir@MASINE_IP
+cd /home/appsecir/Documents/Logs
+cat application-incident-logs.jsonl
 ```
 
-Task 2:
-```
-Which tool type analyses logs and aggregates security events across applications?
-
-SIEM
-
-Which IR phase focuses on deploying emergency WAF rules to stop an ongoing exploit?
-
-Containment
-```
-
-Task 3:
-```
-Which approach reduces the likelihood of serious application incidents occurring? 
-
-Secure by Design
-
-Which OWASP Top 10 category highlights the risk of poor observability in applications?
-
- A09: Security Loging and Monitoring Failures
-
-What type of document outlines step-by-step actions to contain and respond to specific security incidents?
-
-IR playbooks
-```
-
-Task 4:
-```
-What is a common detection method involving incentivising third parties to find vulnerabilities?
-
-Bug Bounty
-
-What specific mechanism allows a vulnerable feature to be disabled instantly without redeploying the application?
-
-Feature Flag
-
-What type of tool is commonly used to block specific malicious traffic patterns or IP addresses during an incident?
-
-WAF
+выделим 4 подозрительных активностей:
 
 ```
+{"event_id":"3d4e5f60-7182-93a0-b1c2-d3e4f5a61016","ts":"2025-08-24T19:17:32Z","level":"WARN","logger":"security.audit","msg":"user_id mismatch","src_ip":"203.0.113.56","method":"GET","path":"/users/103/profile","status":200,"response_ms":34,"session_id":"8a2a9e9b-5b7f-4c0a-9a3b-1d2e3f4a1010","auth":{"user_id":106,"email":"sam.jones@company.thm"},"requested_user_id":103,"accessed_profile":{"user_id":103,"email":"aaron.miller@company.thm","name":"Aaron Miller","account_tier":"Pro"},"rule":"ACCESS_CONTROL_VIOLATION","alert":"access_control_violation"}
 
-Task 5:
-```
+{"event_id":"4e5f6071-8293-a0b1-c2d3-e4f5a6b71017","ts":"2025-08-24T19:18:12Z","level":"WARN","logger":"security.audit","msg":"user_id mismatch","src_ip":"203.0.113.56","method":"GET","path":"/users/104/profile","status":200,"response_ms":31,"session_id":"8a2a9e9b-5b7f-4c0a-9a3b-1d2e3f4a1010","auth":{"user_id":106,"email":"sam.jones@company.thm"},"requested_user_id":104,"rule":"ACCESS_CONTROL_VIOLATION","alert":"access_control_violation"}
 
+{"event_id":"5f607182-93a0-b1c2-d3e4-f5a6b7c81018","ts":"2025-08-24T19:18:34Z","level":"WARN","logger":"security.audit","msg":"user_id mismatch","src_ip":"203.0.113.56","method":"GET","path":"/users/105/profile","status":200,"response_ms":31,"session_id":"8a2a9e9b-5b7f-4c0a-9a3b-1d2e3f4a1010","auth":{"user_id":106,"email":"sam.jones@company.thm"},"requested_user_id":105,"rule":"ACCESS_CONTROL_VIOLATION","alert":"access_control_violation"}
+
+{"event_id":"60718293-a0b1-c2d3-e4f5-a6b7c8d91019","ts":"2025-08-24T19:18:56Z","level":"WARN","logger":"security.audit","msg":"user_id mismatch","src_ip":"203.0.113.56","method":"GET","path":"/users/101/profile","status":200,"response_ms":31,"session_id":"8a2a9e9b-5b7f-4c0a-9a3b-1d2e3f4a1010","auth":{"user_id":106,"email":"sam.jones@company.thm"},"requested_user_id":101,"rule":"ACCESS_CONTROL_VIOLATION","alert":"access_control_violation"}
 ```
+Теперь запомним пару ключевых значений для получения флага:
+1. Эти логи очень похожи на уязвимость `IDOR`, когда мы получаем несанкционированный доступ к аккаунту, в данном случае `/users/:id/profile`.
+2. Сам `email` атакующего: `sam.jones@company.thm`
+3. Отключем уязвимую конечную точку с использованием администратора с ID 999
+4. Первый успешный вход: `2025-08-24 19:17:32`
+
+Теперь открываем тест для получения флага: 
+1. What should have been in place to prevent the discovered vulnerability from reaching production? Select two.
+   `Secure coding practices and code review` и `A threat model identifying access control flaws`
+2. What vulnerability did you identify? `IDOR`
+3.  Отключем уязвимую конечную точку с использованием администратора с ID 999
+4. What should be recommended to the web development team to fix the IDOR vulnerability? `Enforce server-side validation that the session user matches the requested user ID`
+5. What log pattern or keyword should be monitored after the patch is deployed? `user_id mismatch`
+6. What Document should be updated after this incident IDOR response procedures? `ir playbook`
+
+Ответ: `THM{AppS3c_Inc1d3NT_R3sp0Nder}`
+
+## Task 7
+
+Эта комната охватила совпадение между AppSec и реагированием на инциденты, показывая, как эти две практики могут быть использованы для повышения эффективности другой. Поскольку заявки становятся все более и более ориентированными, никогда не было более важно быть готовым к инцидентам и своевременно и эффективно реагировать на них. Вот краткое изложение того, что было освещено в этом зале:
+
+    Почему AppSec ИК вопросы и какие инструменты можно использовать для его достижения
+    Важность подготовки к инцидентам с применением приложений и шаги, которые могут быть предприняты для обеспечения того, чтобы вы были
+    Как эффективно обнаруживать и сдерживать угрозу/атаку приложения
+    Соображения, которые необходимо принять при восстановлении после инцидента с заявлением
+    Как важно извлечь уроки из инцидента в обеспечении того, чтобы будущие инциденты с приложениями были лучше обработаны или даже лучше предотвращены.
+
+Ответ: `-`
