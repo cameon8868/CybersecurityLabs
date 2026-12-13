@@ -104,7 +104,7 @@ Which IR phase focuses on deploying emergency WAF rules to stop an ongoing explo
 
 Which approach reduces the likelihood of serious application incidents occurring? `Secure by Design`
 
-Which OWASP Top 10 category highlights the risk of poor observability in applications? `A09: Security Loging and Monitoring Failures`
+Which OWASP Top 10 category highlights the risk of poor observability in applications? `A09: Security Logging and Monitoring Failures`
 
 What type of document outlines step-by-step actions to contain and respond to specific security incidents? `IR playbooks`
 
