@@ -78,6 +78,8 @@
 1. What operator waits for the first command to finish before running the next command? `&&`
 2. What redirector allows us to save the output of a command without overwriting the contents of a file? `>>`
 
+---
+
 # Linux Fundamentals Part 2
 
 ## Task 1
@@ -243,3 +245,46 @@ If I were the root user on the computer, where would I expect my files to be sto
 What would the command be to switch to the user "user2"? `su -l user2`
 
 Now that we are user2, output the contents of "important", what is the flag? `THM{SU_USER2}`
+
+---
+
+# Linux Fundamentals Part 3
+
+## Task 1
+Добро пожаловать в третью часть (и финал) Linux Модуль Основы. 
+### Ответ
+`-`
+
+## Task 2
+Подключаемся к виртуальной машине `ssh tryhackme@10.49.176.2`
+Ответ: `-`
+
+## Task 3
+
+### Виды терминальных текстовых редакторов
+
+### Nano
+Запуск: `nano filename`
+
+Nano имеет несколько функций, которые легко запомнить, и охватывает самые общие вещи, которые вы хотите от текстового редактора, в том числе:
+- Поиск текста
+- Копирование и наклеивание
+- Прыгать на номер строки
+- Узнать, на каком номере строки вы находитесь
+Вы можете использовать эти функции nano, нажав клавишу " Ctrl " (которая представлена как на Linux) и соответствующее письмо. Например, для выхода мы хотели бы нажать " Ctrl " и " X " на выход из " Нано " .
+
+## VIM 
+VIM - гораздо более продвинутый текстовый редактор. Хотя вы не должны знать все расширенные функции, полезно упомянуть об этом для повышения ваших навыков Linux.
+
+Некоторые из преимуществ VIM, хотя и занимают гораздо больше времени, чтобы ознакомиться, включают в себя:
+
+- Настраиваемый - вы можете изменить сочетания клавиш, чтобы быть выбранным вами
+- Синтаксис-выделение - это полезно, если вы пишете или поддерживаете код, что делает его популярным выбором для разработчиков программного обеспечения
+- VIM работает на всех терминалах, где нано не может быть установлен
+- Есть много ресурсов, таких как чит-листы, учебные пособия и виды, доступные для вас.
+
+### Ответ
+Create a file using Nano. `-`
+
+Edit "task3" located in "tryhackme"'s home directory using Nano. What is the flag? `THM{TEXT_EDITORS}`
+
