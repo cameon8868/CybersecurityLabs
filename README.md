@@ -11,3 +11,24 @@
 - **Hack The Box (HTB)** — это ведущая онлайн-платформа для практического обучения кибербезопасности, предоставляющая лаборатории и машины (Machines), которые имитируют реальные среды и уязвимости. HTB позволяет пользователям развивать навыки пентеста, решения задач и повышать квалификацию в условиях, приближенных к боевым. [MyProfile](https://profile.hackthebox.com/profile/01a200c2-22b2-72b4-ba8a-cd960559c583?utm_medium=copy_url)
 
 - **Cylab Academy** — бесплатная образовательная платформа по кибербезопасности от Университета Карнеги-Меллон (ранее picoCTF), предлагающая практические задания и соревнования CTF для развития навыков. [MyProfile](https://learn.cylabacademy.org/users/Cameon)
+
+
+# TryHackMe
+
+Мои заметки и разборы комнат TryHackMe, сгруппированные по уровню сложности.
+
+## 🟢 Easy
+
+| Комната | Темы |
+|---|---|
+| [Careers in Cyber](Easy/CareersInCyber.md) | Направления и карьера в кибербезопасности |
+| [Inside a Computer System](Easy/InsideAComputerSystem.md) | Устройство компьютера и основные компоненты |
+| [Linux Fundamentals](Easy/LinuxFundamentals.md) | Основы Linux и работа в командной строке |
+| [Search Skills](Easy/SearchSkills.md) | Поиск информации и OSINT-навыки |
+| [Windows Fundamentals](Easy/WindowsFundamentals.md) | Основы Windows |
+
+## 🟠 Medium
+
+| Комната | Темы |
+|---|---|
+| [AppSec IR](Medium/AppSecIR.md) | Безопасность веб-приложений и реагирование на инциденты |
