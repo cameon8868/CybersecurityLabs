@@ -21,11 +21,11 @@
 
 | Комната | Темы |
 |---|---|
-| [Careers in Cyber](Easy/CareersInCyber.md) | Направления и карьера в кибербезопасности |
-| [Inside a Computer System](Easy/InsideAComputerSystem.md) | Устройство компьютера и основные компоненты |
-| [Linux Fundamentals](Easy/LinuxFundamentals.md) | Основы Linux и работа в командной строке |
-| [Search Skills](Easy/SearchSkills.md) | Поиск информации и OSINT-навыки |
-| [Windows Fundamentals](Easy/WindowsFundamentals.md) | Основы Windows |
+| [Careers in Cyber](TryHackMe/Easy/CareersInCyber.md) | Направления и карьера в кибербезопасности |
+| [Inside a Computer System](TryHackMe/Easy/InsideAComputerSystem.md) | Устройство компьютера и основные компоненты |
+| [Linux Fundamentals](TryHackMe/Easy/LinuxFundamentals.md) | Основы Linux и работа в командной строке |
+| [Search Skills](TryHackMe/Easy/SearchSkills.md) | Поиск информации и OSINT-навыки |
+| [Windows Fundamentals](TryHackMe/Easy/WindowsFundamentals.md) | Основы Windows |
 
 ## 🟠 Medium
 
