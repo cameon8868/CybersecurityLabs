@@ -26,6 +26,7 @@
 | [Linux Fundamentals](TryHackMe/Easy/LinuxFundamentals.md) | Основы Linux и работа в командной строке |
 | [Search Skills](TryHackMe/Easy/SearchSkills.md) | Поиск информации и OSINT-навыки |
 | [Windows Fundamentals](TryHackMe/Easy/WindowsFundamentals.md) | Основы Windows |
+| [Windows Command Line](TryHackMe/Easy/WindowsCommandLine.md) |Работа в командной строке Windows|
 
 ## 🟠 Medium
 
