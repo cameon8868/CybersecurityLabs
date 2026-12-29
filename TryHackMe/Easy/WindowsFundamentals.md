@@ -1,5 +1,11 @@
 # Windows Fundamentals
 
+## Содержание
+
+- [Linux Fundamentals Part 1](#Windows-fundamentals-part-1)
+- [Linux Fundamentals Part 2](#Windows-fundamentals-part-2)
+- [Linux Fundamentals Part 3](#Windows-fundamentals-part-3)
+
 # 📘 Part 1
 
 ## Task 3
