@@ -2,9 +2,9 @@
 
 ## Содержание
 
-- [Linux Fundamentals Part 1](#Windows-fundamentals-part-1)
-- [Linux Fundamentals Part 2](#Windows-fundamentals-part-2)
-- [Linux Fundamentals Part 3](#Windows-fundamentals-part-3)
+- [Windows Fundamentals Part 1](#Windows-fundamentals-part-1)
+- [Windows Fundamentals Part 2](#Windows-fundamentals-part-2)
+- [Windows Fundamentals Part 3](#Windows-fundamentals-part-3)
 
 # 📘 Part 1
 
