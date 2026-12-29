@@ -2,11 +2,11 @@
 
 ## Содержание
 
-- [Windows Fundamentals Part 1](#Windows-fundamentals-part-1)
+- [📘 Windows Fundamentals part 1](#Windows-fundamentals-part-1)
 - [Windows Fundamentals Part 2](#Windows-fundamentals-part-2)
 - [Windows Fundamentals Part 3](#Windows-fundamentals-part-3)
 
-# 📘 Part 1
+# 📘 Windows Fundamentals part 1
 
 ## Task 3
 
