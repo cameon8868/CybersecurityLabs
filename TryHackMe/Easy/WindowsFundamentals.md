@@ -2,7 +2,7 @@
 
 ## Содержание
 
-- [📘 Windows Fundamentals part 1](#Windows-fundamentals-part-1)
+- [Windows-fundamentals-part-1](#-windows-fundamentals-part-1))
 - [Windows Fundamentals Part 2](#Windows-fundamentals-part-2)
 - [Windows Fundamentals Part 3](#Windows-fundamentals-part-3)
 
