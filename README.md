@@ -41,4 +41,4 @@
 
 | Комната | Темы |
 |---|---|
-| [Linux Fundamentals](#) |  Основы Linux и работа в командной строке |
+| [Linux Fundamentals](HackTheBox/Easy/LinuxFundamentals.md) |  Основы Linux и работа в командной строке |
