@@ -1,4 +1,4 @@
-# Linux Structure
+# Linux Fundamentals 
 
 ### Linux - Cheat Sheet
 
