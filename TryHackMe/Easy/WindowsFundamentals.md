@@ -2,9 +2,9 @@
 
 ## Содержание
 
-- [Windows-fundamentals-part-1](#-windows-fundamentals-part-1))
-- [Windows Fundamentals Part 2](#Windows-fundamentals-part-2)
-- [Windows Fundamentals Part 3](#Windows-fundamentals-part-3)
+- [Windows-fundamentals-part-1](#-windows-fundamentals-part-1)
+- [Windows-fundamentals-part-2](#-windows-fundamentals-part-2)
+- [Windows-fundamentals-part-3](#-windows-fundamentals-part-3)
 
 # 📘 Windows Fundamentals part 1
 
@@ -73,7 +73,7 @@ NTFS устраняет многие ограничения предыдущих
 - Как быстро открыть диспетчер задач
 
 
-# 📘 Part 2 
+# 📘 Windows Fundamentals part 2
 
 ## Task 2
 
@@ -138,7 +138,7 @@ Cлайдер имеет четыре уровня безопасности, к�
 - Также получили небольшую теорию о работе `CLI` в `cmd`.
 - Быстрое открытие диспетчера задач через горячие клавиши `Ctrl+Shift+Esc`.
 
-# 📘 Part 3
+# 📘 Windows Fundamentals part 3
 
 ## Task 2
 
