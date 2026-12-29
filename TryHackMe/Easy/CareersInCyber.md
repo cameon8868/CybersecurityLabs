@@ -1,4 +1,4 @@
-# [CareerInCyber](https://tryhackme.com/room/careersincyber)
+# CareerInCyber
 
 ## Task 1
 
