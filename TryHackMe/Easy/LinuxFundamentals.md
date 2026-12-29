@@ -1,7 +1,3 @@
-# Конспекты по кибербезопасности: TryHackMe
-
-Личные заметки и прохождение учебных комнат платформы [TryHackMe](https://tryhackme.com).
-
 ## Содержание
 
 - [Linux Fundamentals Part 1](#linux-fundamentals-part-1)
