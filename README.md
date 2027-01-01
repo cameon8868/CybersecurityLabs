@@ -29,6 +29,7 @@
 | [Windows Fundamentals](TryHackMe/Easy/WindowsFundamentals.md) | Основы Windows |
 | [Windows Command Line](TryHackMe/Easy/WindowsCommandLine.md) | Работа в командной строке Windows |
 | [Networking Concepts](TryHackMe/Easy/NetworkingConcepts.md) | Концепции сетей и их работа |
+| [CryptographyBasics](TryHackMe/Easy/CryptographyBasics.md) | Основы криптографии |
 
 ## 🟠 Medium
 
